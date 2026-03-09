@@ -1,0 +1,30 @@
+/* تأكد أن الرابط يبدأ بـ @import مباشرة */
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* باقي التنسيقات الخاصة بمنصة أصول */
+:root {
+  --gold: #d4af37;
+  --text-muted: #888;
+}
+
+body {
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
+  background-color: #070709;
+}
+
+.gradient-text {
+  font-family: 'Playfair Display', serif;
+  background: linear-gradient(135deg, #D4AF37, #9A7D26);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.text-gold {
+  color: #d4af37;
+}
+
+.bg-gold {
+  background-color: #d4af37;
+}
